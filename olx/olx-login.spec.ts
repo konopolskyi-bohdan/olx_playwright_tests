@@ -1,5 +1,5 @@
 import { test } from "@playwright/test"
-import { LoginPage } from "../page-objects/LoginOlxPage"
+import { LoginPage } from "../pages/LoginOlxPage"
 
 test.only("Login to account", async ({ page }) => {
     const loginPage = new LoginPage(page)

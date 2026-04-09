@@ -1,8 +1,8 @@
 import { test } from "@playwright/test"
-import { HomePage } from "../../page-objects/HomePage"
-import { LoginPage } from "../../page-objects/LoginPage"
-import { PaymentPage } from "../../page-objects/PaymentPage"
-import { Navbar } from "../../page-objects/Navbar"
+import { HomePage } from "../../pages/HomePage"
+import { LoginPage } from "../../pages/LoginPage"
+import { PaymentPage } from "../../pages/PaymentPage"
+import { Navbar } from "../../pages/Navbar"
 
 test.describe("New Payment", () => {
      let homePage: HomePage

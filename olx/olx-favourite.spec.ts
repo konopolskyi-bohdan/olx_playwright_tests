@@ -1,5 +1,5 @@
 import { test } from "@playwright/test";
-import { FavoritesPage } from "../page-objects/FavouritePage";
+import { FavoritesPage } from "../pages/FavouritePage";
 
 test.only("Favorites page opens", async ({ page }) => {
   const favoritesPage = new FavoritesPage(page);

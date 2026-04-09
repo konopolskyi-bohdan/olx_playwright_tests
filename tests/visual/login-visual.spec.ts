@@ -1,6 +1,6 @@
 import { test } from "@playwright/test"
-import { HomePage } from "../../page-objects/HomePage"
-import { LoginPage } from "../../page-objects/LoginPage"
+import { HomePage } from "../../pages/HomePage"
+import { LoginPage } from "../../pages/LoginPage"
 
 test.describe("Login Page Visual Tests", () => {
     let homepage: HomePage 

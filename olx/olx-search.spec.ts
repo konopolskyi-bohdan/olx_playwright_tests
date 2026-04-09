@@ -1,5 +1,5 @@
 import { test } from "@playwright/test"
-import { SearchPage, KeyboardKey } from "../page-objects/SearchPage"
+import { SearchPage, KeyboardKey } from "../pages/SearchPage"
 
 test.only("Search opens results page", async ({ page }) => {
   const searchPage = new SearchPage(page);
